@@ -1,0 +1,12 @@
+name: "FinOps Beacon"
+description: "FinOps Beacon helps Azure teams assign VM sizing and unused disk findings to an owner and compare usage charges after an infrastructure change. Paid subscriptions start at $49 per month with a 14-day trial available."
+source_url: "https://finopsbeacon.com/azure"
+category: "Cloud Cost Management"
+tags:
+  - "cloud-cost-management"
+  - "azure"
+  - "infrastructure-optimization"
+  - "paid"
+icon_url: "https://finopsbeacon.com/social/finops-beacon.png"
+markdown: "## Pricing\n\nPro costs $49 per month for up to five cloud accounts and five users. Business costs $199 per month for up to 20 cloud accounts and 15 users. The 14-day Business trial requires no card.\n\n## Links\n\n- [Azure product and pricing](https://finopsbeacon.com/azure)\n- [Sample review with fictional data](https://finopsbeacon.com/demo)\n"
+updated_at: "2026-12-13 05:18"
